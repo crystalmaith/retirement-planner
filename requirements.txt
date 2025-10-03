@@ -1,0 +1,11 @@
+streamlit>=1.33
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2.30
+requests>=2.31
+beautifulsoup4>=4.12
+plotly>=5.22
+matplotlib>=3.8
+tqdm>=4.66
+scipy>=1.10
+pytest>=8.0
